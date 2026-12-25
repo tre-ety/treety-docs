@@ -18,4 +18,4 @@ Last updated: 25 December 2026
 
 **Changes.** We will update this page before any version of the game that changes these answers.
 
-**Contact:** [tre.etyllc@gmail.com]
+**Contact:** tre.etyllc@gmail.com
