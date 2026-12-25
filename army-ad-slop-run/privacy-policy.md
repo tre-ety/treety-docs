@@ -4,7 +4,7 @@ Last updated: 25 December 2026
 
 **In short:** the game collects nothing about you, whatever your age. It has no accounts, no adverts and no tracking.
 
-**Who we are.** Army Ad Slop Run is an Android game made by treety ([LEGAL NAME]).
+**Who we are.** Army Ad Slop Run is an Android game made by treety (JIO MIGUEL ONG).
 
 **What the game collects.** Nothing. It does not have permission to use the internet, so it cannot send anything to us or to anyone else.
 
@@ -18,4 +18,4 @@ Last updated: 25 December 2026
 
 **Changes.** We will update this page before any version of the game that changes these answers.
 
-**Contact:** [DEVELOPER EMAIL]
+**Contact:** [tre.etyllc@gmail.com]
